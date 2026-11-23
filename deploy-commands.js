@@ -13,7 +13,7 @@ for (const folder of commandFolders) {
   }
 }
 
-const rest = new REST({ version: "10" }).setToken(process.env.TOKEN);
+const rest = new REST({ version: "10", timeout: 30000 }).setToken(process.env.TOKEN);
 
 (async () => {
   console.log("Deploying slash commands...");
