@@ -1,0 +1,13 @@
+**STATUS SERVER:** 
+
+- `ONLINE 🟢`
+
+**CONNECT**
+> **IP Address:** `nusantarabatu.id`
+> **Bedrock Port:** `19132`
+
+**VERSI YANG DIDUKUNG**
+> **Java Edition:** `1.20 - Latest`
+> **Bedrock Edition:** `1.21.130 - Latest`
+
+-# Nusantarabatu.
